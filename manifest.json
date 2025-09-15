@@ -1,0 +1,36 @@
+{
+  "name": "雪球净化助手",
+  "description": "自动隐藏雪球指定页面的部分元素，让内容更纯净",
+  "version": "1.0",
+  "manifest_version": 3,
+  "action": {
+    "default_popup": "hello.html",
+    "default_icon": {
+      "16": "snow1.png",
+      "32": "snow1.png",
+      "48": "snow1.png",
+      "128": "snow1.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://xueqiu.com/*/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_end"
+    },
+    {
+      "matches": [
+        "https://xueqiu.com/*"
+      ],
+      "js": [
+        "shouye.js"
+      ],
+      "run_at": "document_end"
+    }
+  ],
+  "permissions": []
+}
